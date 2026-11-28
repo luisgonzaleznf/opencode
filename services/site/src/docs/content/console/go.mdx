@@ -18,7 +18,7 @@ The service is designed primarily for international users and provides stable gl
 ## How it works
 
 1. Sign in to the [OpenCode Console](https://opencode.ai/console), subscribe to Go, Go Plus, or Go Teams, and add your billing details.
-2. Run `/connect` in the TUI and choose **OpenCode**, then **OpenCode account**. Approve the sign-in in your browser and pick the workspace with your Go subscription.
+2. Run `/connect` in the TUI and choose **OpenCode**, then **OpenCode account**. Approve the sign-in in your browser.
 
    ```text
    /connect
@@ -30,8 +30,8 @@ The service is designed primarily for international users and provides stable gl
    /models
    ```
 
-Go models come through the OpenCode connection, so `/connect` has no separate **OpenCode Go** entry. To use a key
-instead, create one under **Account settings** → **Personal API keys** in the Console and connect it with
+Go models come through the OpenCode connection, so `/connect` only lists **OpenCode Go** if you already saved a Go key.
+To use a key instead, create one under **Account settings** → **Personal API keys** in the Console and connect it with
 `opencode auth login opencode-go`.
 
 <Callout>
